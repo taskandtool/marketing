@@ -15,26 +15,24 @@ audience from the ad itself.
 ## Fits
 
 Ads already running with tracking in place, and enough budget that a new
-ad gets a fair test. Without that, start with a test set of nine (the
-`ad` skill).
+ad gets a fair test. Without that, start with a first set (the
+`ads` skill).
 
 ## What it looks like
 
 - Research what the buyer is in pain about and what they want, from sales
   calls, reviews and the `research` brief.
-- Every ad built as hook, the future they want, how to get there, and the
-  action. Statics and short clips.
 - A small cohort of new ads into each ad set daily or weekly (Cody runs
   about five a day per ad set).
 - Losers off by a rule the owner agreed (for example, cost per lead well
   above target after a set spend); winners get more budget and new hooks.
-- Look at the winners as pictures, write down what they share, and brief
-  the next cohort from that.
+- Look at the winners as pictures and make more ideas around what won,
+  each with its own look.
 - Follow each ad to revenue: ad, visit, lead in the CRM, closed deal.
 
 ## Tools
 
-- Making: the `ad`, `copywriting` and `video` skills; for person-to-camera
+- Making: the `ads` skill; for person-to-camera
   clips, an avatar service (HeyGen) or a video model.
 - Launching and switching off: Meta with ads management, or the owner in
   Ads Manager.

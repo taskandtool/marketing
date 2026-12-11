@@ -16,8 +16,7 @@ need to see an ad several times before they act.
 ## Fits
 
 A clear offer, a page that converts, and a budget the owner can lose while
-it learns. Conversion tracking comes first (the `results` skill,
-"Tracking"); without it the platforms optimise for clicks, not customers.
+it learns. Conversion tracking comes first; without it the platforms optimise for clicks, not customers.
 
 ## What it looks like
 
@@ -31,7 +30,7 @@ it learns. Conversion tracking comes first (the `results` skill,
 
 ## Tools
 
-- Making the ads: the `ad` skill, as a set of distinct ideas.
+- Making the ads: the `ads` skill, as a set of distinct ideas.
 - Launching and audiences: Meta with ads management, Google with Google
   Ads (its developer token needs Google's approval), or the owner in each
   ads manager.

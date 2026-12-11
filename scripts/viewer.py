@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""The marketing app as a website: Quartz over the brand, research, claims,
-creatives, emails, results and reports, with search, backlinks and a graph,
+"""The marketing app as a website: Quartz over the brand, research,
+creatives, emails and results, with search, backlinks and a graph,
 each creative showing its pictures and clips. Standard library only; runs
 from any directory.
 
@@ -18,6 +18,7 @@ The viewer's look is viewer/quartz.config.yaml (colours, fonts, panels);
 its plugins are pinned in viewer/quartz.lock.json. Approvals are not here:
 they are the Deliverables tab's, live.
 """
+import argparse
 import fcntl
 import hashlib
 import json
@@ -31,9 +32,20 @@ import sys
 import time
 from urllib.parse import urlparse
 
-from common import Parser, die, root
 
-ROOT = root()
+def die(msg, code=1):
+    print(msg, file=sys.stderr)
+    sys.exit(code)
+
+
+class Parser(argparse.ArgumentParser):
+    """argparse whose misuse exits 2 with a Try: line."""
+
+    def error(self, message):
+        die(f"{self.prog}: {message}\n  Try: python3 scripts/{self.prog} --help", 2)
+
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CMD = "python3 scripts/viewer.py"
 VIEWER = os.path.join(ROOT, "viewer")
 QUARTZ_TAG = "v5.0.0"
@@ -47,8 +59,8 @@ QUARTZ_DIR = os.environ.get("QUARTZ_DIR") or os.path.expanduser(
 DEV_CONTENT = os.path.join(os.path.dirname(QUARTZ_DIR), "content")
 BUILD_CONTENT = os.path.join(os.path.dirname(QUARTZ_DIR), "content-build")
 # What the site shows: these folders and files, linked in, never copied.
-FOLDERS = ("creatives", "emails", "reports", "research", "brand", "public", "media", "specs", "raw")
-FILES = ("claims.md", "results.md", "plan.md")
+FOLDERS = ("creatives", "emails", "research", "brand", "public", "media", "raw")
+FILES = ("results.md", "plan.md")
 # The local plugins, beside the config: shown as text / a creative's files /
 # a colour beside its hex.
 LOCAL_PLUGINS = ("safe-text", "creative-files", "swatches")
@@ -325,14 +337,11 @@ HOME_ROWS = [
     ("creatives/", "Creatives", "ads and posts with their pictures and clips, newest first"),
     ("emails/", "Emails", "cold emails, sequences and newsletters"),
     ("results.md", "Results", "what ran and what it did, newest first"),
-    ("reports/", "Monthly reports", "each month's numbers and what to make next"),
     ("plan.md", "Plan", "the strategies chosen, and why"),
     ("research/", "Research", "competitors, hooks, what customers say, and the brief"),
-    ("claims.md", "Claims", "every fact a piece may state, with its source"),
     ("brand/", "Brand", "positioning, voice and visual identity"),
     ("public/", "The business", "the facts about it"),
-    ("media/", "Photos and clips", "your own, and where each may be used"),
-    ("specs/", "Platform specs", "sizes, limits and policy per platform"),
+    ("media/", "Photos and clips", "your own photos and clips"),
     ("raw/", "Raw material", "sites, reviews and transcripts as they arrived"),
 ]
 

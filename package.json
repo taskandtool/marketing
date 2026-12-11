@@ -1,7 +1,7 @@
 {
   "name": "marketing",
   "private": true,
-  "description": "Ads, posts and emails for one business, browsable as a website: Quartz over the brand, research, claims, creatives, emails, results and reports.",
+  "description": "Ads, posts and emails for one business, browsable as a website: Quartz over the brand, research, creatives, emails and results.",
   "scripts": {
     "dev": "python3 scripts/viewer.py dev",
     "build": "python3 scripts/viewer.py build",

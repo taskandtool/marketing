@@ -7,7 +7,7 @@ description: "Researches the market into research/ and a brief: competitors' sit
 
 Read competitors' ads for what they keep paying for, and posts, comments,
 reviews and searches for what customers say. Do customers first, and end
-with a brief for the `ad-ideas` skill.
+with a brief for the `ads` and `social-post` skills.
 
 Fetching:
 
@@ -33,7 +33,7 @@ Copy and tick:
 - [ ] 1. Agree the competitors with the owner (three to five, local first).
       Find more by reading the live results for the owner's own search terms.
 - [ ] 2. **Customers' words.** Reviews of the owner and of competitors
-      (five-star for hooks, one-star for objections), comments on the
+      (what they praise and what they complain about), comments on the
       owner's own posts, People Also Ask and autocomplete for the owner's
       terms. Save what you read to `raw/`, then write verbatim phrases into
       `research/audience.md` under wants, dislikes, worries, objections.
@@ -51,7 +51,7 @@ Copy and tick:
       can answer or complain about a problem the owner fixes. Write the ten
       worth a reply to `research/conversations.md`: the link, the date, the
       question in a few words, and a draft reply in the owner's voice (the
-      `copywriting` skill). Show it as a deliverable; the owner replies.
+      `writing` skill). Show it as a deliverable; the owner replies.
 - [ ] 6. **The brief.** Write `research/brief.md` (shape below) and tell the
       owner the three things that change what you would make.
 
@@ -87,17 +87,10 @@ that, and it outranks everything here.
 
 `research/brief.md`, one page:
 
-- the three recurring angles, with who runs them and for how long
-- the two longest-lived formats
-- the top five customer phrases and the top three objections
-- the angle nobody claims
+- what buyers say, in their words, and what stops them
+- what the market already repeats, with who runs it and for how long
+- what nobody claims
 - the searches worth a post
-- five to eight hypotheses, ranked by signal strength and ease of
-  production, each as "We believe [hook, format or angle] will work because
-  [observation over time] suggests [what the audience does]."
-
-Also note the market's sophistication: whether every competitor already makes
-the same claim (the `ad-ideas` skill decides what that means).
 
 ## Lines not to cross
 
@@ -106,20 +99,10 @@ the same claim (the `ad-ideas` skill decides what that means).
   post is still personal data. Lists of people to contact
   come from a connected service and are kept apart from `research/`.
 - **Record the pattern, not the ad.** Write down the idea one level above
-  the execution ("before and after of a real job, split frame"). Never copy
+  the execution. Never copy
   a competitor's words or images, or paste either into a prompt.
-- **Quote a customer in an ad only with their consent**, even when they
-  wrote about a competitor. Use mined phrases to shape your wording; don't
-  quote them.
 - **Fetch only what the brief needs.** Set a results limit on every run and
   keep short quotes. Never like or comment automatically.
 - **Stop at a login, an age gate or a CAPTCHA** and say so. The only way
   past one is a connection the owner grants, used as its instructions say.
 
-## Cadence
-
-A full pass at setup. Monthly: re-read competitors' active ads and note
-what is new, what stopped, and what crossed 30 or 90 days. Weekly while
-anything is live: the owner's own comments and results first, then new
-conversations worth joining. Quarterly, or before a launch or a price
-change: reviews, searches and organic again, and a new brief.

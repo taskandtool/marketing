@@ -10,48 +10,30 @@ bought. They go out from the owner's own account, never ours, and only to
 people who agreed to hear from the business. Put a way to stop getting
 them in every email.
 
-## Kinds
+## The emails
 
-- **Newsletter:** one idea from recent work (a result, a lesson, a question
-  customers keep asking), a subject under 50 characters, one link. Weekly
-  or monthly at the same time. Skip a week with nothing new. Take the
-  material from `creatives/`, `results.md` and what the owner says.
-- **Follow-ups** after a signup, booking or quote, starting the moment it
-  happens:
-  - straight away: thanks, and what happens next;
-  - a day later: how to get the most from it, or what to have ready;
-  - then a few days apart: why the business does it this way, one customer's
-    story per email, and a check-in from the owner ("any questions?").
+The goal is an email this reader opens, reads and acts on. Each one gives
+them something they are glad to have and one thing to do, in the owner's
+voice and on brand (`brand/voice.md`; the `writing` skill for the words).
+Find what only this business could send them now. Use what is known to
+raise opens and clicks, and choose the approach that fits this email;
+look it up when unsure. Every email in a sequence has its own reason to
+exist, and no two read alike.
 
-  Stop when they buy, book or reply. Replies go to the owner's inbox; draft
-  an answer to each.
-- **Past customers:** the reminder they would want (a yearly service, the
-  season's job), or one piece of news worth their time.
-
-Example, a newsletter:
-
-```
-Subject: Why your radiators are cold at the top
-
-Hi Ruth,
-
-Three of the jobs we did this month were radiators cold at the top. All three just needed bleeding.
-
-It takes two minutes with a radiator key. Turn the heating off, open the valve at the top corner a quarter turn until water comes out, then close it. Check the pressure gauge is back between 1 and 1.5.
-
-If it's still cold after that, reply and I'll tell you what to check next.
-
-Mark, Hollis Heating
-Unsubscribe: <link>
-```
+- **Newsletter:** only when there is something new worth their time.
+- **Follow-ups** start the moment the signup, booking or quote happens and
+  stop when they buy, book or reply. Replies go to the owner's inbox;
+  draft an answer to each.
+- **Past customers:** the reminder they would want, or news worth their
+  time.
 
 ## Files
 
 `emails/YYYY-MM-DD-<slug>/email.md`: frontmatter `kind: newsletter |
 follow-up | customers`, `audience` and `status`, then each email's
 subject, preview line and body (a follow-up sequence lists when each one
-goes). Facts only from `claims.md`. Run `python3 scripts/check.py` (it
-scans `emails/`), then show `email.md` as a deliverable
+goes). Facts only from `public/` and `brand/`. Review once
+(the `tropes` skill), then show `email.md` as a deliverable
 (`create-deliverables`, in the `work` skill).
 
 ## Drafts and sending

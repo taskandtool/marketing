@@ -11,7 +11,7 @@ piece to approve.
 It's made to run on Task & Tool. Each app there has its own computer for
 your AI agent. The agent uses the skills and scripts in this repo to
 research competitors, write ads, posts and emails, make their pictures and
-check every fact before you see it. The work is plain text files. You can
+review each piece before you see it. The work is plain text files. You can
 browse all of it as a website built with Quartz.
 
 ## Get started
@@ -30,9 +30,8 @@ page](https://taskandtool.com/starter-apps/marketing).
 
 The agent reads your website and your Google listing. It writes notes on
 your voice, colors, audience, services, prices and reviews. You can send
-photos in the chat for the agent to use. Every fact the agent may use is a
-numbered line in `claims.md` with its source. When a fact is missing, the
-agent asks you for it.
+photos in the chat for the agent to use. Every fact the agent uses comes
+from those notes. When a fact is missing, the agent asks you for it.
 
 ### Research on your competitors' ads and reviews
 
@@ -51,12 +50,11 @@ evidence and how easy they are to make. It also finds ten threads where
 people ask about what you sell. It drafts replies in your voice. You post
 the replies.
 
-### Ads sized to each platform's specs
+### Ads sized for each platform
 
-A test set is three ideas in three formats each: nine ads. The agent picks
-from 45 static ad formats and 15 kinds of hook. It sizes the pictures to the
-specs for Meta, TikTok, LinkedIn, Google, Pinterest and YouTube. For a video
-ad, the agent writes a script and shot briefs for the clips it generates.
+Ask for ads and the agent makes a set, each with its own idea and its own
+look, from your notes and your photos. It writes the words that go beside
+each one and sizes the pictures for the platform.
 
 <p>
   <img src="https://taskandtool.com/images/marketing/bellwork-boxing-ad-free.webp" width="240" alt="Bellwork Boxing's Facebook ad: First class $0">
@@ -82,73 +80,50 @@ The agent puts newsletters into Klaviyo as campaigns. It sets up follow-ups
 after a signup, booking or quote as Klaviyo flows. For a note to a few
 customers, it writes one Gmail draft per customer. You send them. For a
 business that sells to other businesses, the agent can also build a verified
-list and write a cold email sequence of two or three emails. Each cold email
-is under 120 words.
+list and write a cold email sequence of two or three emails.
 
-### Pictures and short clips
+### Pictures
 
-The agent starts from your own photo when one fits. It uses the photo as it
-is or edits it. Otherwise it makes a picture from scratch in your brand's
-style. Clips are 4 to 8 seconds long. The agent makes them from a shot brief
-through OpenRouter (Veo by default) or a Higgsfield connection.
+The agent starts from your own photo when one fits. Otherwise it makes a
+picture from scratch or builds one as a graphic.
 
-### Previews as they will look in the feed
+### A review before you see anything
 
-The agent draws each piece as it will look on Facebook, Instagram, X,
-LinkedIn or TikTok. It adds your name and logo and cuts the caption at the
-platform's cutoff. The agent sends it to the chat for your approval. You
-approve it or send it back with a note.
+Before you see an ad or a post, the agent reviews it once: is it clear, is
+it good for its platform, can every word be read on a phone, is every
+fact in your notes, and does anything look or sound machine-made. It
+fixes what it finds.
 
-### Checks on every piece
+### A record of what worked
 
-Before you see any work, the agent runs `scripts/check.py` and fixes any
-problem it finds.
-
-| Check | Problem |
-|---|---|
-| Facts | A claim in a piece isn't a numbered line in `claims.md`, or a claim's source file is missing |
-| Copy | Wording that sounds like AI, and copy over the platform's text limits |
-| Pieces | A missing field, platform or file in a creative |
-| Specs | Platform specs last checked over 90 days ago |
-| Brand | One of the four required brand notes is missing |
-
-### Monthly reports on what worked
-
-With a Meta connection, the agent reads your ads' spend, clicks and leads.
-It also reads your posts' reach, saves and shares. With Search Console and
-Google Analytics, it adds the searches and pages people found you through.
-For other platforms, send the agent your export. Ask for a monthly report,
-or have the agent schedule one. The report is one page. In it the agent
-names the best and worst piece and three things to make next.
+Ask how your ads and posts did. The agent reads the numbers from your own
+accounts through a connection, or from an export you send, and keeps them
+in `results.md`. It never estimates a number. You can have it do this on a
+schedule.
 
 ### Browse the work as a website
 
 The viewer is a Quartz site of the app's notes. It has search, a folder
 explorer, backlinks and a graph. Open an ad or post and you see the piece:
-its copy, pictures and clips beside its platform, angle and hook. A brand
+its copy, pictures and clips beside its platform. A brand
 color written as a hex code has a swatch next to it.
 
 ### Skills in this repo
 
 The agent loads a skill, a file of instructions, when it needs one. There
-are 14 here:
+are 9 here:
 
 | Skill | What it's for |
 |---|---|
-| `marketing` | The folders, the shape of a piece and the order of work |
 | `brand` | Gathering facts, photos and the brand's look |
 | `research` | Competitors' ads and posts, customers' words, threads worth a reply |
-| `ad-ideas` | Ranked ideas from the research |
-| `copywriting` | Hooks and lengths for each platform |
 | `writing` | Writing in the owner's voice and editing the draft |
-| `ad` | Paid ads to each platform's specs |
-| `social-post` | Organic posts, slideshows and a week from one idea |
-| `video` | Beats, sound and shot briefs for clips |
+| `ads` | Ads: each ad's picture and the words beside it |
+| `social-post` | Organic posts in your voice, each with its picture |
 | `email` | Newsletters and follow-ups as drafts |
 | `cold-email` | Lists, verification, sequences and replies |
 | `growth-plan` | Which two or three strategies to run for months |
-| `results` | Your numbers and the monthly report |
-| `tropes` | Spotting copy, pictures and video that look machine-made |
+| `tropes` | Spotting copy and pictures that look machine-made, and the review |
 
 ### Prompts and scripts on a schedule
 
@@ -157,7 +132,7 @@ a new chat. It can also be a command the agent runs. For example:
 
 | Job | Prompt |
 |---|---|
-| Monthly report | "Record how my ads did and tell me what to make next" |
+| Monthly numbers | "Record how my ads did and tell me what to make next" |
 | This week's posts | "Write this week's social posts and show them to me" |
 
 The agent leaves a scheduled job's work as a draft or a paused ad unless
@@ -176,7 +151,7 @@ has:
   can see all of it. That includes research and raw material.
 - Connections to Meta, Google, Klaviyo, ScrapeCreators, Apify and any
   service with an API. We hold their keys.
-- Scheduled jobs for the reports and posts above
+- Scheduled jobs for the numbers and posts above
 - Sign-in for your team on the viewer
 
 ## Make it your own
@@ -190,20 +165,17 @@ repo.
 
 ```
 brand/  public/   notes on the brand and the business's published facts
-claims.md         every fact a piece may state, numbered, with its source
-media/            your photos and clips, and which ones may be used
+media/            your photos and clips
 research/         competitors, customers' words, threads and the brief
 creatives/        one ad or post per folder: creative.md, pictures, clips
 emails/           one email or sequence per folder
 results.md        what ran and what it did, newest first
 plan.md           the strategies chosen, and why
 lists/            the people a strategy reaches
-reports/          the monthly reports
-specs/            sizes, limits and policy for each platform
 raw/              material as it arrived: crawls, downloads, notes
-scripts/          the checks, previews, clips, the viewer and their tests
+scripts/          the viewer and its tests
 viewer/           the viewer's settings and its three plugins
-.claude/skills/   the 14 skills
+.claude/skills/   the 9 skills
 AGENTS.md         what the agent reads first
 .taskandtool/     setup for an install on Task & Tool
 starter-app.json  what the app needs and its chat suggestions
@@ -219,12 +191,7 @@ The agent runs these on the app's computer.
 - `npm run build`: build the viewer as a static site in `dist/`.
 - `npm run deploy`: build the viewer and publish it to production. Task &
   Tool only.
-- `python3 scripts/check.py`: run the checks above. Add `--status sent` to
-  list the pieces sent for your approval.
-- `python3 scripts/preview.py <folder>`: draw a piece as it will look in the
-  feed. Add `--send` on Task & Tool to put it in the chat for approval.
-- `python3 scripts/make_video.py`: make a clip through OpenRouter.
-- `python3 scripts/test_scripts.py`: test the scripts.
+- `python3 scripts/test_viewer.py`: test the viewer.
 
 ## Third-party tools
 

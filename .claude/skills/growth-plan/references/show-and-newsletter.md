@@ -33,8 +33,7 @@ willing to host every week for a year. Slow: judged at twelve months.
 
 - Transcripts: the recording tool's own, or a transcription service
   (Deepgram).
-- Posts from an episode: the `social-post` skill and its repurpose
-  reference; clips from the transcript's timestamps, cut by the owner's
+- Posts from an episode: the `social-post` skill; clips from the transcript's timestamps, cut by the owner's
   editor or a clipping tool.
 - The newsletter: the `email` skill, sent from the owner's email tool.
 - Guests: invite them with the research and outreach email from

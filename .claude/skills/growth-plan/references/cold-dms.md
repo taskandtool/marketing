@@ -29,7 +29,7 @@ profile looks like someone worth answering.
 
 - A LinkedIn and X automation tool (PhantomBuster), or an X DM inbox
   (InboxApp).
-- The words: `copywriting`, in the owner's voice.
+- The words: `writing`, in the owner's voice.
 
 ## Watch
 

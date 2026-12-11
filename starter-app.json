@@ -10,14 +10,9 @@
         "why": "Run this app's AI and pictures on your own OpenAI account"
       },
       {
-        "provider": "openrouter-api",
-        "strength": "suggested",
-        "why": "Generate short video clips for ads and posts (Veo and others)"
-      },
-      {
         "provider": "higgsfield",
         "strength": "suggested",
-        "why": "Generate short video ads and pictures (Seedance, Kling and others)"
+        "why": "Generate pictures and short clips (Seedance, Kling and others)"
       },
       {
         "provider": "scrapecreators",
@@ -99,8 +94,8 @@
     },
     {
       "id": "make-a-test-set",
-      "label": "Make a test set of ads",
-      "prompt": "Make a small test set of ads from the ideas I picked."
+      "label": "Create ads",
+      "prompt": "Create 6 ads."
     },
     {
       "id": "write-this-week-s-posts",
@@ -111,16 +106,6 @@
       "id": "what-is-waiting-for-approval",
       "label": "What's waiting for my approval?",
       "prompt": "What's waiting for my approval?"
-    },
-    {
-      "id": "record-the-results",
-      "label": "Record how my ads did",
-      "prompt": "Record how my ads did and tell me what to make next."
-    },
-    {
-      "id": "re-verify-the-platform-specs",
-      "label": "Check the ad specs are current",
-      "prompt": "Check the ad platform specs are still current and update any that changed."
     }
   ]
 }

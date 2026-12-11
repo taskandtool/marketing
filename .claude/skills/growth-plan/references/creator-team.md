@@ -27,7 +27,7 @@ for five to ten creators for a few months.
 
 - Tracking: a short-form tracker (Shortimize), or public counts through a
   scraper (ScrapeCreators, Apify).
-- Briefs and hooks: the `copywriting` and `video` skills.
+- Briefs and hooks: the `ads` skill.
 
 ## Watch
 

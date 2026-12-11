@@ -1,5 +1,5 @@
-# The marketing viewer: Quartz 5 over the brand, research, claims, creatives,
-# emails, results and reports. scripts/viewer.py copies this into the Quartz
+# The marketing viewer: Quartz 5 over the brand, research, creatives,
+# emails and results. scripts/viewer.py copies this into the Quartz
 # install and fills in the title and the local plugins' paths. Yours to
 # change: colours, fonts, which panels show. Plugins are pinned in
 # quartz.lock.json beside this file.
@@ -60,8 +60,8 @@ plugins:
     options:
       includeAll: false
       # A creative's status is left out: what waits for approval is the
-      # Deliverables tab's, live; url is the post once it is live.
-      includedProperties: [kind, platform, format, angle, hook, campaign, claims, url, type, updated, last_verified]
+      # Deliverables tab's, live.
+      includedProperties: [kind, platform, type, updated, last_verified]
       excludedProperties: []
       hidePropertiesView: false
       delimiters: ---

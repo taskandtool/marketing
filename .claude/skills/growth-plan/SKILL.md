@@ -15,7 +15,7 @@ owner has connected that does the same job.
 
 Propose two or three, never the whole list. Start from who buys
 (businesses or households) and where (nearby or anywhere), then what
-exists already (a list, traffic, proof in `claims.md`, an ad budget, the
+exists already (a list, traffic, proof in `public/proof.md`, an ad budget, the
 owner's time on camera) and how soon it has to pay. Read a strategy's
 skill or file before proposing it.
 
@@ -67,7 +67,6 @@ the owner picks Build your own on the Connections tab.
   run then skips anyone already contacted and everyone who said no.
 - Nothing is spent, sent, posted or launched without the owner's yes.
   Ads go up paused; emails and DMs go out from the owner's tools.
-- Run it by hand once and show the owner; repeat it only when it works
-  ("Making it repeat" in the `marketing` skill).
+- Run it by hand once and show the owner; repeat it only when it works.
 - A number in `plan.md` or a report comes from the owner's accounts, never
   from a strategy's example.

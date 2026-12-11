@@ -9,12 +9,11 @@
 
 # Working material and output are the owner's, made on their own machine.
 # The folders and the notes that explain them ship with the app; nobody's
-# brand, research, creatives, emails or reports do.
+# brand, research, creatives or emails do.
 /brand/*
 /public/*
 creatives/*
 emails/*
-reports/*
 research/*
 media/clips/*
 media/photos/*

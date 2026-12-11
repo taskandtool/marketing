@@ -50,8 +50,7 @@ const PLATFORMS = { facebook: "Facebook", meta: "Facebook", instagram: "Instagra
 const box = (style, children) => ({ type: "paragraph", children, data: { hName: "div", hProperties: { style } } })
 
 /** A post or ad as one card, the way a feed shows it: the business, the
- * caption, then the pictures and clips. The feed's own look per platform is
- * scripts/preview.py's; this is the same piece in the viewer's colours. */
+ * caption, then the pictures and clips. */
 export function cardNodes(frontmatter) {
   const kind = frontmatter?.kind
   if (kind !== "post" && kind !== "ad") return []

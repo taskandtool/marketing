@@ -30,7 +30,7 @@ making tutorials or reviews in it.
   (ScrapeCreators, Apify).
 - Outreach: the `cold-email` skill. Affiliate tracking: the owner's affiliate
   tool.
-- Their videos as ads: the `ad` skill.
+- Their videos as ads: the `ads` skill.
 
 ## Watch
 

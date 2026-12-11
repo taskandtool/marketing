@@ -10,8 +10,7 @@ businesses. It rarely fits a business selling to households: in the UK and
 EU it needs each person's consent. Few households answer. Say so and suggest
 the `growth-plan` skill.
 
-Done when the list is verified in `lists/`, the emails pass
-`python3 scripts/check.py`, and the owner has approved the first batch.
+Done when the list is verified in `lists/`, the emails have had their one review, and the owner has approved the first batch.
 
 ## Steps
 
@@ -32,8 +31,8 @@ Copy and tick:
       the invalid and risky ones. Bounces ruin a sending domain.
 - [ ] 4. **Write the sequence** (below) to
       `emails/YYYY-MM-DD-<slug>/email.md` with `kind: cold`, `audience`
-      and `status`, then each email's subject, preview line and body. Run
-      `python3 scripts/check.py` and show `email.md` as a deliverable
+      and `status`, then each email's subject, preview line and body. Review them once
+      and show `email.md` as a deliverable
       (`create-deliverables`, in the `work` skill).
 - [ ] 5. **Send**, once approved:
       - a handful: one Gmail draft per person through the owner's `google`
@@ -51,33 +50,22 @@ Copy and tick:
 
 ## The emails
 
-- **Two or three over about ten days:** the first asks for a short
-  conversation, a follow-up adds something new (a link to book, a result),
-  and at most one last note.
-- **Plain text, under 120 words.** The first line is about the reader. No
-  images, and no link in the first email beyond the signature. Facts only
-  from `claims.md`.
-- **Put the business's postal address and a way to opt out in every email**
-  ("Reply no and I won't write again"). The rest depends on where the reader
-  lives. In the EU and UK, writing to a person at a company needs a real
-  business reason. When unsure, ask the owner.
+The goal is a reply. A cold email is from one person to one person: why
+you are writing to them in particular, what you offer, and one easy
+thing to answer. Write it on brand, in the owner's voice
+(`brand/voice.md`), with the approach that fits this reader; use what is
+known to earn opens and replies, and look it up when unsure. No two
+emails in a batch could be swapped. A follow-up says something new. Stop
+on any reply.
 
-Example:
-
-```
-Subject: Your Larkfield office plants
-
-Hi Dana,
-
-I walked past Hartley & Co on Tuesday and saw the big fig in your window is losing leaves. That's usually a draught or too much water in winter.
-
-I look after plants for six offices in Larkfield. A visit is every two weeks, £40 a month for up to ten plants, and I replace anything that dies.
-
-Would a free check of the fig be useful? I can come by any morning next week.
-
-Sam Okafor, Greenroom Plants, 14 Mill Lane, Larkfield
-Reply no and I won't write again.
-```
+- **Plain text.** No images, and no link in the first email beyond the
+  signature. Facts only from `public/` and `brand/`.
+- **Put the business's postal address and a plain way to say no in every
+  email.** The rest depends on where the reader lives. In the EU and UK,
+  writing to a person at a company needs a real business reason. When
+  unsure, ask the owner.
+- **Review once,** on the finished batch
+  (the `tropes` skill), side by side.
 
 ## Watching it
 
@@ -86,7 +74,6 @@ campaign. Bounces under about 2% and spam complaints near zero; above
 that, stop and fix the list. Add each run's counts (found, sent, replied,
 booked) to `results.md`.
 
-Once a list works, repeat it ("Making it repeat" in the `marketing`
-skill). A job per source finds, verifies and adds new people and skips
+Once a list works, repeat it. A job per source finds, verifies and adds new people and skips
 anyone already contacted. The owner approves the first batch of each new
 list.
